@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-11-29";
+const LAST_CHECKED = "2026-11-30";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,14 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-11-27", displayDate: "27 novembre 2026",
+    title: "Mandeure : des parents d'élèves s'opposent au projet de fusion des deux écoles maternelles",
+    url: "https://www.toutmontbeliard.com/2026/11/27/mandeure-des-parents-deleves-sopposent-au-projet-de-fusion-des-deux-ecoles-maternelles/",
+    source: "ToutMontbéliard.com",
+    summary: "Les parents d'élèves de la maternelle Frédéric-Bataille rejettent le projet de fusion des deux écoles maternelles de Mandeure, affirmant que 98 % des familles consultées y sont opposées ; une rencontre avec l'adjoint à l'Éducation est prévue le 1er décembre.",
+    categories: ["ecole", "municipale"],
+  },
   {
     date: "2026-11-18", displayDate: "18 novembre 2026",
     title: "Deux piétons percutés par des véhicules dans le Pays de Montbéliard",
