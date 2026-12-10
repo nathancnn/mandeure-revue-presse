@@ -171,7 +171,7 @@ function initPressReview() {
       'aria-label="' + escapeHtml(article.title) + ", " + escapeHtml(article.source) + ", " + escapeHtml(article.displayDate) + ', ouvre un nouvel onglet">' +
         '<div class="tool-card__meta">' + tags + '<span class="tool-card__date">' + article.displayDate + "</span></div>" +
         '<p class="tool-card__name">' + highlight(article.title, query) + "</p>" +
-        '<p class="tool-card__desc">' + highlight(article.summary, query) + "</p>" +
+        (article.summary ? '<p class="tool-card__desc">' + highlight(article.summary, query) + "</p>" : "") +
         '<div class="tool-card__footer">' +
           '<span class="tool-card__source">' + article.source + "</span>" +
           '<span class="tool-card__link">Lire l’article' +
@@ -186,7 +186,7 @@ function initPressReview() {
     if (!normQuery) return true;
     return (
       normalize(article.title).includes(normQuery) ||
-      normalize(article.summary).includes(normQuery) ||
+      normalize(article.summary || "").includes(normQuery) ||
       normalize(article.source).includes(normQuery)
     );
   }

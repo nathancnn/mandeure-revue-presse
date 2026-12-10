@@ -1,0 +1,40 @@
+name: Mise à jour de la revue de presse
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-revue-de-presse
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Chercher les nouveaux articles
+        run: python3 update.py
+
+      - name: Publier les changements
+        run: |
+          if git diff --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          n=$(git diff -U0 data.js | grep -c '^+    title:' || true)
+          git config user.name "revue-de-presse-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.js
+          if [ "$n" -gt 0 ]; then
+            git commit -m "Ajout automatique : $n nouvel(s) article(s)"
+          else
+            git commit -m "Verification du $(date +%Y-%m-%d) : aucun nouvel article"
+          fi
+          git push
