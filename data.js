@@ -21,6 +21,42 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-06-13", displayDate: "13 juin 2026",
+    title: "Mandeure. Jean-Jacques Chipaux honoré pour 40 ans de bénévolat",
+    url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM08yb2VHTVZ0dVVxQmJnLWlndnlGcURhY2J3VE5sUWdPQk1nR2dUb2trN2VYN0puUURXeGt5cFE5LWdocGREVjBabk1HUGkxRG9uOWNPQUVST0RscUwtaE9wWWw4ZHFkbDNwRGFVb1dqZnlNSEE3alJqWUtnajEyWkluYTNZSEY2cVJTbGxGZEhIVHphSGluZ3JlVVpJdVc2Qk1N?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-04-07", displayDate: "7 avril 2026",
+    title: "Mandeure. Une moisson de récompenses pour Mélogamme au concours des écoles de musique",
+    url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTEVmcC1FQ2tuTFFMaTE5ZjlyMzBoUzlXM0xsbTU4ZXotWDh2VFdoTHhxMXhCbURFbk9ORlpSdXNRT052VU8yakZPWVpkcmlxazY5c1RJVEVETlVtaDc3TnpxTV9BWS1xWmNRSV8tMnVRT3dGbm5DN3NWYUNscWFwNThpeGVKV1BsYW5RMEN5d3BDOEJhTHdieWtZN0lZMmR0azRTWk85UFR2UWVYYlFKb21pQWxlOExES2NJUFgxTU82dkEy?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture", "ecole"],
+    auto: true,
+  },
+  {
+    date: "2026-03-21", displayDate: "21 mars 2026",
+    title: "Mandeure. Un espace multisensoriel à découvrir à la médiathèque",
+    url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1RtTUFDR1dVTGtMSElDQ0RVejhYYzNGcjZRTmZMN01vU3JJM1ZTU2ZkT0ZsYUp3VEVwUWtTMDhxeF9sZ1haQ3JNQmtBUTh0U1Iyc2xPX2duRUVzb0x0T3k0eE5BTmZKM0N4WW15VFlZaU9jOUxpVkx0V3RNVFZKb0swc0s3Q1pfc2dHSHUxcC1QVDZqQWlvUURILVR3SEJXNkI1Q0s4QQ?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture"],
+    auto: true,
+  },
+  {
+    date: "2026-02-22", displayDate: "22 février 2026",
+    title: "Mandeure. Ils dérobent des bijoux chez un couple de personnes âgées",
+    url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTGQ4OTJDRlJIYU1ybGRFczFHb0pqbEQ0Z2VpMzVPM0NjdXBuVUFOb3lnRGNPanRWNUhnVWwwQjBGd2lYd1AyNVpnME4zVi05eWVDMDNqTmNYUHZ2bXl6bE5mQjh1d1NSdnFRSm05Q0lWVEZqWm8yNzZ4VXdHeGw4WjZIQWN6RWVHRkVBNG4xWTBaNzg2RUV0OFkwMVhvS1hQVzJFLWh1Ni1WTFEwQmJucHB6bVdMTXNxM0FR?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
     date: "2026-12-09", displayDate: "9 décembre 2026",
     title: "Musique. Star Wars et Star Trek en soutien de l’orchestre d’harmonie de Mandeure",
     url: "https://www.estrepublicain.fr/culture-loisirs/2026/12/09/star-wars-et-star-trek-en-soutien-de-l-orchestre-d-harmonie-de-mandeure",
