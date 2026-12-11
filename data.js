@@ -21,6 +21,42 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-11", displayDate: "11 décembre 2026",
+    title: "Mandeure : repas et colis de Noël 2026 pour les seniors",
+    url: "https://www.toutmontbeliard.com/2026/12/11/mandeure-repas-et-colis-de-noel-2026-pour-les-seniors/",
+    source: "ToutMontbéliard.com",
+    summary: "",
+    categories: ["evenement"],
+    auto: true,
+  },
+  {
+    date: "2026-09-01", displayDate: "1 septembre 2026",
+    title: "Mandeure. Le nouveau principal Étienne Bertoneche prêt pour la rentrée",
+    url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzZvVkVxdDg4eXRiaHpIbHdlTTZRQk15dUpXSVZWNWlRZF9wZl9BYThiV2haYnZtQjBidFJvc3lVYmU5d1VHaXgtb0Ytb3lfOXVhYl9HbUsxRjRLdjlkNW1VSUVSYWcyUkN6T3ZEdk0zZUNhUDJ5eXVRbkZVYVd5S21lUWJMa0c5NGNaNl9ibUpiWm9Qc0ItUGhDcHM1OW1XQ0NyWkJ3N0tjaVVkWHJPYg?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["ecole"],
+    auto: true,
+  },
+  {
+    date: "2026-03-11", displayDate: "11 mars 2026",
+    title: "Doubs. La voiture percute un arbre à Mandeure : les deux occupants hospitalisés",
+    url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHVNU2ludDdYcC1IMnZJN0FIYWt4bFNidHhhclZEOHFxdUM0SWRqTk5ZcGlKcmI3S1RJY3RUSE5hWEplZ1dUZVNjVzlTbGR1SVZseEtNcWNEajlvUXlOQ2dRTDcwZXhjSjdxMmdJUURSanZwaHI1WG1hR1dzVk5NSGZXMFZQeWg4OHJjWjdTbXJ6cVhPTTBfbllRTlBuTUgxLS0xRTRsWDVQR1h1R2lsZDZwc2R2a1JoRmpZeTlNeVpvRzBEeUM0?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
+    date: "2025-04-25", displayDate: "25 avril 2025",
+    title: "Parkinson : à Mandeure, Franck, 47 ans, pointe les douleurs muettes de la maladie",
+    url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVjM2ZEdVMXBPSnJqeGNNMW5MZWVYWmRMaV9XWlJ6V0lsVDFUZWp2RktlRUprYy0xY09nZmF1V1BackROcDRFcl9GbjhtNUNwQkoyYWZRMkpDWFhEMHpQd1dNWDRmTFh1bjN6dGtybUdEcnJLTFB2UTRWSE9nQWZCUy1aTmRkQmRjby1xdWI0SVlQYk5VOW96azJwWFgtbzd3MTZkN09lNHM3aGRBMk85bmMtUWVPbmtDV3RkalFfVG1WanRWYUE5cUZnUWdpVFlsZU1lY2FWcw?oc=5",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
     date: "2026-11-03", displayDate: "3 novembre 2026",
     title: "Mandeure. Pierre Mougin retrace l'histoire de l'église paléo-chrétienne le 7 novembre",
     url: "https://www.estrepublicain.fr/culture-loisirs/2026/11/03/pierre-mougin-retrace-l-histoire-de-l-eglise-paleo-chretienne-le-7-novembre",
