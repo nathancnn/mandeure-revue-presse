@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-11";
+const LAST_CHECKED = "2026-12-12";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -22,6 +22,24 @@ const CATEGORIES = [
 const ARTICLES = [
   {
     date: "2026-12-11", displayDate: "11 décembre 2026",
+    title: "Mandeure. Changement de commandement et remises de distinctions chez les sapeurs-pompiers",
+    url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWlaLUlCQzdJSGU1Q2lUQnMydURPRWVSN25MbVpIS09tY3J0b2tzcHQ4S0VnMDZVY2FDNnkwT3FRU0wxZHl3XzVfZVpub3p4NmpJSW9XTFNvUTdBaEczQ1J2MkU5SWRoWjg1dWd2WXF5Mk0yVmFLemhkUG5xZTBfTEw3SWFtd1NxWVJJMWM3RkJ6LVBsWlBFYmthRmJ2b3lraGZrMmczelN5dXY2R3IySGU5c1VvWmNfM2ZiRVdxVW9WcGh6eVhr?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
+    date: "2024-12-10", displayDate: "10 décembre 2024",
+    title: "Mandeure. Concert : au cœur des mythes et légendes avec l’Harmonie",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2024/12/10/concert-au-coeur-des-mythes-et-legendes-avec-l-harmonie",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture", "association", "evenement"],
+    auto: true,
+  },
+  {
+    date: "2026-12-11", displayDate: "11 décembre 2026",
     title: "Mandeure : repas et colis de Noël 2026 pour les seniors",
     url: "https://www.toutmontbeliard.com/2026/12/11/mandeure-repas-et-colis-de-noel-2026-pour-les-seniors/",
     source: "ToutMontbéliard.com",
@@ -32,7 +50,7 @@ const ARTICLES = [
   {
     date: "2026-09-01", displayDate: "1 septembre 2026",
     title: "Mandeure. Le nouveau principal Étienne Bertoneche prêt pour la rentrée",
-    url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzZvVkVxdDg4eXRiaHpIbHdlTTZRQk15dUpXSVZWNWlRZF9wZl9BYThiV2haYnZtQjBidFJvc3lVYmU5d1VHaXgtb0Ytb3lfOXVhYl9HbUsxRjRLdjlkNW1VSUVSYWcyUkN6T3ZEdk0zZUNhUDJ5eXVRbkZVYVd5S21lUWJMa0c5NGNaNl9ibUpiWm9Qc0ItUGhDcHM1OW1XQ0NyWkJ3N0tjaVVkWHJPYg?oc=5",
+    url: "https://www.estrepublicain.fr/education/2026/09/01/le-nouveau-principal-etienne-bertoneche-pret-pour-la-rentree",
     source: "Est Républicain",
     summary: "",
     categories: ["ecole"],
@@ -41,7 +59,7 @@ const ARTICLES = [
   {
     date: "2026-03-11", displayDate: "11 mars 2026",
     title: "Doubs. La voiture percute un arbre à Mandeure : les deux occupants hospitalisés",
-    url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHVNU2ludDdYcC1IMnZJN0FIYWt4bFNidHhhclZEOHFxdUM0SWRqTk5ZcGlKcmI3S1RJY3RUSE5hWEplZ1dUZVNjVzlTbGR1SVZseEtNcWNEajlvUXlOQ2dRTDcwZXhjSjdxMmdJUURSanZwaHI1WG1hR1dzVk5NSGZXMFZQeWg4OHJjWjdTbXJ6cVhPTTBfbllRTlBuTUgxLS0xRTRsWDVQR1h1R2lsZDZwc2R2a1JoRmpZeTlNeVpvRzBEeUM0?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/03/11/voiture-contre-un-arbre-a-mandeure-les-deux-occupants-hospitalises",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
