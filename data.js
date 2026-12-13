@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-12";
+const LAST_CHECKED = "2026-12-13";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,15 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-08-06", displayDate: "6 août 2026",
+    title: "En image | Mandeure. Les compagnons du Boitchu comptent deux nouveaux membres",
+    url: "https://www.estrepublicain.fr/societe/2026/08/06/les-compagnons-du-boitchu-comptent-deux-nouveaux-membres",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["association"],
+    auto: true,
+  },
   {
     date: "2026-12-11", displayDate: "11 décembre 2026",
     title: "Mandeure. Changement de commandement et remises de distinctions chez les sapeurs-pompiers",
