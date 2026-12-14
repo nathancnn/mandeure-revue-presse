@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-13";
+const LAST_CHECKED = "2026-12-14";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -21,6 +21,96 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-13", displayDate: "13 décembre 2026",
+    title: "Mandeure. La collecte au profit de la Ligue dépasse les 9 700 €",
+    url: "https://www.estrepublicain.fr/sante/2026/12/13/la-collecte-au-profit-de-la-ligue-depasse-les-9-700",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-08-22", displayDate: "22 août 2026",
+    title: "Mandeure. Il allume un barbecue sauvage à même le sol et récolte une amende de 135 €",
+    url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGhfSU4tMjhPSVpIaDBTck1zUUFBYzlCc3ItSE03aTNDalV1dmFPUHR4clc5UGFoSFlDX01weU1UeHRWZGQxaDVkR2lSdi02UDhlZDRzdy1SQ0VHd0haOXNwWWlnTHhzOWZqRDlMYWtOejBTdjRjaUpBWG01Z1hfSnZBTHJwdFVPdHRJdG9sZ0Q0cmNleTloazJ5WWJUTS15ZzFzUDNTbE5WSXRqYXc2QlJlSEhCaVY2RHhLNWhPWFVmSml5d2U3V2lZQVBRMGs?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-08-19", displayDate: "19 août 2026",
+    title: "Mandeure. De nouveaux cours et ateliers à l’association socioculturelle",
+    url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzI4REIteC1pMHhveVQ4Ml9JZ3c1RmZIV3dTT0JVMDNiTFhZeGZiS05vRkZwd1FwMU91bDNjXzNtcDVvNTBLZzl5SmZ1QTlKSE85b3VmMkRUZXJ2RlNWc2xSSUJ5RUJMOUdaLWhrUUI2d1JmeE5WZ2k4dEpnRFRoMng5YjIwLWJPOWJmYTA5bGxIb2NCUUJGU090dUc1Ty1VMTA4eXBXTGxMTEdGcW5MRDRhQlpfVFY3RlE?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["association"],
+    auto: true,
+  },
+  {
+    date: "2026-07-11", displayDate: "11 juillet 2026",
+    title: "Mandeure. Visé par des tirs de mortiers : « Je subis des représailles parce que j’ouvre ma bouche »",
+    url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFpkMWc4SFBLa2pJTWlyNVFBaWFCZzNpUkZIRWxwQmtaNWNMNVYySDdDQmVWRnFwbHBLVkRKNWkzcUhvYVprU2FDQzNWcVVNZ0p1cVZnRC1PNDJVYllxVVEtUkVKS0wzOURoeXEtaURmTHJSUEhqdmpyT3ctVFl5Uy1hci04VGhLUW1pdURsY2NHUl9WVUFacjFSTVN0am1zVllLWG95dUxubXhLSG52ekRQV3dQR3c4aVNsMnpKeHdrd3lsYXVYQkx2SEF1UjhZb0FwQ2cwT2tiVGZsS1E?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
+    date: "2026-07-03", displayDate: "3 juillet 2026",
+    title: "Mandeure. L’Orchestre d’Harmonie fête ses 140 ans en mode Pop & Groove",
+    url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSmlYWGVHemVIOFhmN21EeEM0UTdXTHhCZXRaMHVWenVHeG1CNGFibWZCTkFYNENzMjdYbFBqSWlnR1FXVk4zbkctY0dzcVRYcUJ1MThVQUE0VFY2Qll6b2xZSVlYdUJnNWZDZTMzVXlVaGd1QjJxOUEyclBqYXg3ZEFWVkVqcnFPc1Z1anVtYzYyYTRCdTFRXy1CQVoxR2ZKVmZoQ2JWRlJNcjgwUXV5LUp4Vms1MFpwbDN4T1lJV20?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture", "association", "evenement"],
+    auto: true,
+  },
+  {
+    date: "2026-06-30", displayDate: "30 juin 2026",
+    title: "Mandeure. Finances communales : un diagnostic qui appelle à la vigilance",
+    url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTDVmWFFFUEc3aGtIUllYZ21QbEowV0VQSlZweEpEM3ZRbm9HcWd4eW5ZSFdZYTQ5dllaZ1BvLTBURkZiQ294V3k4Y2pxdjJqWm9lbHFSSHppMFRiRGpHNDRxU0pKN3VsRUwtYWo1YmRSNThITE1tMGRPYllKdk80eDZDMDgxUWJBRUNpaTVreEh5ei1WTUVKei1MaWJoTXlCUVYwZEY2YVJtWS11V3FZcg?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["municipale"],
+    auto: true,
+  },
+  {
+    date: "2026-05-22", displayDate: "22 mai 2026",
+    title: "BMX. Le BMX Besançon présent en nombre à Mandeure au championnat BFC",
+    url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcE42aERPX2NBdlh0aDM5TDJLYWxDamc4N2ZNVzV2amtFNURsMTBLV1ZpbnBXemozeG1PWWlqZmFETWJ0TDd4a3NobUp3czlrZFNKQ1NDT3RTYVhRX0FacDJpTVoxRi0waUpkVDByYUVSUlpCWFMzNVdZSHlTczEtRFJLRGRHbUk3LTRHOGJPX253TjUxSm5TWnVTY0dTbUVuWHRtYWRwS3NhVEFBNG9j?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["sport"],
+    auto: true,
+  },
+  {
+    date: "2026-03-22", displayDate: "22 mars 2026",
+    title: "Municipales 2026. Mandeure : Stéphane Podgora élu maire avec près de 53 % des voix",
+    url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV09LY0tTQzlyTXBEX0pZblVZa2pFTm5IeTVKTkNvWE8tSUdXRTF1VEQxTlRUekV4U1VxSmlJM053ZGNjd09adkN3c3ZPNDlOUS1NN2E1eWRjX2VuNjRXWDhMTksyYnFjcEdqNVB3ZDJjZU9ZSXRtM0Z1SDB1dTN0djVxM3plaWZzNjhxQ0pYY2RLNXdOaExXZE54dEU3V016OGZac2k2S19Vb3NIU25wWQ?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["municipale"],
+    auto: true,
+  },
+  {
+    date: "2026-01-16", displayDate: "16 janvier 2026",
+    title: "Mandeure. Les travaux du pavillon de valorisation du site antique vont enfin commencer",
+    url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmhrQVg5SV85TjZONGNUMkJTcDZ5Y0ZRQmhEUHdZUVVFc3VVZkN4YmNNRXZCU2VVRG1zNkVIVjBOTVRMRFFTUGQwZGYxN0ZEZnl3T1o3NGhMQ1RFQWNpMDhsUGM2bms5WkdUM2hJX1FWSWJXVkp4OU1qVXZNT3AyVThoVnZyamFxX3p2czJ2a0Jtay1kcDlEMTlxUGRzWjFRS00xVzQyNGdDMS1Ta081dW40cklvNGR0WEhEVDJsdW1uanh4cVhGdG0wSVRsQQ?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture", "travaux"],
+    auto: true,
+  },
+  {
+    date: "2025-09-01", displayDate: "1 septembre 2025",
+    title: "Mandeure. Nouveaux visages à la rentrée du collège Jean-Paul Guyot",
+    url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2hqSGtHMkh6emhlTDZUTk9FNDN6bGNLcjlCbVZRVHRaUjdsS0MtU21RcldhTzIwb0FZWkd0OWd0MDdtMUQ5WmdkeFhZa1dIYkFKRVVKUVU4RWdub1p4b3ItbHE1X015bk5MWEk4VkFHOTFFQ2RMMkF2OTZYVVRPNzRMaGdUY25HN044WlVZcWJ2QTVlN0hDbUx1aFRac3ozUTNieENJaW02ejg?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["ecole"],
+    auto: true,
+  },
+  {
     date: "2026-08-06", displayDate: "6 août 2026",
     title: "En image | Mandeure. Les compagnons du Boitchu comptent deux nouveaux membres",
     url: "https://www.estrepublicain.fr/societe/2026/08/06/les-compagnons-du-boitchu-comptent-deux-nouveaux-membres",
@@ -32,7 +122,7 @@ const ARTICLES = [
   {
     date: "2026-12-11", displayDate: "11 décembre 2026",
     title: "Mandeure. Changement de commandement et remises de distinctions chez les sapeurs-pompiers",
-    url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWlaLUlCQzdJSGU1Q2lUQnMydURPRWVSN25MbVpIS09tY3J0b2tzcHQ4S0VnMDZVY2FDNnkwT3FRU0wxZHl3XzVfZVpub3p4NmpJSW9XTFNvUTdBaEczQ1J2MkU5SWRoWjg1dWd2WXF5Mk0yVmFLemhkUG5xZTBfTEw3SWFtd1NxWVJJMWM3RkJ6LVBsWlBFYmthRmJ2b3lraGZrMmczelN5dXY2R3IySGU5c1VvWmNfM2ZiRVdxVW9WcGh6eVhr?oc=5",
+    url: "https://www.estrepublicain.fr/societe/2026/12/11/changement-de-commandement-et-remises-de-distinctions-chez-les-sapeurs-pompiers",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
