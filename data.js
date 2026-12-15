@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-14";
+const LAST_CHECKED = "2026-12-15";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,33 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-12-14", displayDate: "14 décembre 2026",
+    title: "Mandeure. Plus de 580 aînés mandubiens célébrés à l'approche des fêtes",
+    url: "https://www.estrepublicain.fr/politique/2026/12/14/plus-de-580-aines-mandubiens-celebres-a-l-approche-des-fetes",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["evenement"],
+    auto: true,
+  },
+  {
+    date: "2025-04-11", displayDate: "11 avril 2025",
+    title: "Pays de Montbéliard. Sur les ruines du lion à Mandeure, un géant mondial du photovoltaïque s’éveille",
+    url: "https://www.estrepublicain.fr/economie/2025/04/11/sur-les-ruines-du-lion-a-mandeure-un-geant-mondial-du-photovoltaique-s-eveille",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["travaux"],
+    auto: true,
+  },
+  {
+    date: "2025-01-27", displayDate: "27 janvier 2025",
+    title: "Mandeure | Anniversaire. Valdemir Venturini a fêté ses 100 printemps",
+    url: "https://www.estrepublicain.fr/societe/2025/01/27/valdemir-venturini-a-fete-ses-100-printemps",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["evenement"],
+    auto: true,
+  },
   {
     date: "2026-12-13", displayDate: "13 décembre 2026",
     title: "Mandeure. La collecte au profit de la Ligue dépasse les 9 700 €",
@@ -41,7 +68,7 @@ const ARTICLES = [
   {
     date: "2026-08-19", displayDate: "19 août 2026",
     title: "Mandeure. De nouveaux cours et ateliers à l’association socioculturelle",
-    url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzI4REIteC1pMHhveVQ4Ml9JZ3c1RmZIV3dTT0JVMDNiTFhZeGZiS05vRkZwd1FwMU91bDNjXzNtcDVvNTBLZzl5SmZ1QTlKSE85b3VmMkRUZXJ2RlNWc2xSSUJ5RUJMOUdaLWhrUUI2d1JmeE5WZ2k4dEpnRFRoMng5YjIwLWJPOWJmYTA5bGxIb2NCUUJGU090dUc1Ty1VMTA4eXBXTGxMTEdGcW5MRDRhQlpfVFY3RlE?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/08/19/de-nouveaux-cours-et-ateliers-a-l-association-socioculturelle",
     source: "Est Républicain",
     summary: "",
     categories: ["association"],
@@ -50,7 +77,7 @@ const ARTICLES = [
   {
     date: "2026-07-11", displayDate: "11 juillet 2026",
     title: "Mandeure. Visé par des tirs de mortiers : « Je subis des représailles parce que j’ouvre ma bouche »",
-    url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFpkMWc4SFBLa2pJTWlyNVFBaWFCZzNpUkZIRWxwQmtaNWNMNVYySDdDQmVWRnFwbHBLVkRKNWkzcUhvYVprU2FDQzNWcVVNZ0p1cVZnRC1PNDJVYllxVVEtUkVKS0wzOURoeXEtaURmTHJSUEhqdmpyT3ctVFl5Uy1hci04VGhLUW1pdURsY2NHUl9WVUFacjFSTVN0am1zVllLWG95dUxubXhLSG52ekRQV3dQR3c4aVNsMnpKeHdrd3lsYXVYQkx2SEF1UjhZb0FwQ2cwT2tiVGZsS1E?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/07/11/vise-par-des-tirs-de-mortiers-je-subis-des-represailles-parce-que-j-ouvre-ma-bouche",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
@@ -59,7 +86,7 @@ const ARTICLES = [
   {
     date: "2026-07-03", displayDate: "3 juillet 2026",
     title: "Mandeure. L’Orchestre d’Harmonie fête ses 140 ans en mode Pop & Groove",
-    url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSmlYWGVHemVIOFhmN21EeEM0UTdXTHhCZXRaMHVWenVHeG1CNGFibWZCTkFYNENzMjdYbFBqSWlnR1FXVk4zbkctY0dzcVRYcUJ1MThVQUE0VFY2Qll6b2xZSVlYdUJnNWZDZTMzVXlVaGd1QjJxOUEyclBqYXg3ZEFWVkVqcnFPc1Z1anVtYzYyYTRCdTFRXy1CQVoxR2ZKVmZoQ2JWRlJNcjgwUXV5LUp4Vms1MFpwbDN4T1lJV20?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/07/03/l-orchestre-d-harmonie-fete-ses-140-ans-en-mode-i-pop-amp-groove-i",
     source: "Est Républicain",
     summary: "",
     categories: ["culture", "association", "evenement"],
@@ -68,7 +95,7 @@ const ARTICLES = [
   {
     date: "2026-06-30", displayDate: "30 juin 2026",
     title: "Mandeure. Finances communales : un diagnostic qui appelle à la vigilance",
-    url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTDVmWFFFUEc3aGtIUllYZ21QbEowV0VQSlZweEpEM3ZRbm9HcWd4eW5ZSFdZYTQ5dllaZ1BvLTBURkZiQ294V3k4Y2pxdjJqWm9lbHFSSHppMFRiRGpHNDRxU0pKN3VsRUwtYWo1YmRSNThITE1tMGRPYllKdk80eDZDMDgxUWJBRUNpaTVreEh5ei1WTUVKei1MaWJoTXlCUVYwZEY2YVJtWS11V3FZcg?oc=5",
+    url: "https://www.estrepublicain.fr/politique/2026/06/30/finances-communales-un-diagnostic-qui-appelle-a-la-vigilance",
     source: "Est Républicain",
     summary: "",
     categories: ["municipale"],
@@ -77,7 +104,7 @@ const ARTICLES = [
   {
     date: "2026-05-22", displayDate: "22 mai 2026",
     title: "BMX. Le BMX Besançon présent en nombre à Mandeure au championnat BFC",
-    url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcE42aERPX2NBdlh0aDM5TDJLYWxDamc4N2ZNVzV2amtFNURsMTBLV1ZpbnBXemozeG1PWWlqZmFETWJ0TDd4a3NobUp3czlrZFNKQ1NDT3RTYVhRX0FacDJpTVoxRi0waUpkVDByYUVSUlpCWFMzNVdZSHlTczEtRFJLRGRHbUk3LTRHOGJPX253TjUxSm5TWnVTY0dTbUVuWHRtYWRwS3NhVEFBNG9j?oc=5",
+    url: "https://www.estrepublicain.fr/sport/2026/05/22/le-bmx-besancon-present-en-nombre-a-mandeure-au-championnat-bfc",
     source: "Est Républicain",
     summary: "",
     categories: ["sport"],
@@ -86,7 +113,7 @@ const ARTICLES = [
   {
     date: "2026-03-22", displayDate: "22 mars 2026",
     title: "Municipales 2026. Mandeure : Stéphane Podgora élu maire avec près de 53 % des voix",
-    url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV09LY0tTQzlyTXBEX0pZblVZa2pFTm5IeTVKTkNvWE8tSUdXRTF1VEQxTlRUekV4U1VxSmlJM053ZGNjd09adkN3c3ZPNDlOUS1NN2E1eWRjX2VuNjRXWDhMTksyYnFjcEdqNVB3ZDJjZU9ZSXRtM0Z1SDB1dTN0djVxM3plaWZzNjhxQ0pYY2RLNXdOaExXZE54dEU3V016OGZac2k2S19Vb3NIU25wWQ?oc=5",
+    url: "https://www.estrepublicain.fr/elections/2026/03/22/mandeure-stephane-podgora-elu-maire-avec-pres-de-53-des-voix",
     source: "Est Républicain",
     summary: "",
     categories: ["municipale"],
@@ -95,7 +122,7 @@ const ARTICLES = [
   {
     date: "2026-01-16", displayDate: "16 janvier 2026",
     title: "Mandeure. Les travaux du pavillon de valorisation du site antique vont enfin commencer",
-    url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmhrQVg5SV85TjZONGNUMkJTcDZ5Y0ZRQmhEUHdZUVVFc3VVZkN4YmNNRXZCU2VVRG1zNkVIVjBOTVRMRFFTUGQwZGYxN0ZEZnl3T1o3NGhMQ1RFQWNpMDhsUGM2bms5WkdUM2hJX1FWSWJXVkp4OU1qVXZNT3AyVThoVnZyamFxX3p2czJ2a0Jtay1kcDlEMTlxUGRzWjFRS00xVzQyNGdDMS1Ta081dW40cklvNGR0WEhEVDJsdW1uanh4cVhGdG0wSVRsQQ?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/01/16/les-travaux-du-pavillon-de-valorisation-du-site-antique-vont-enfin-commencer",
     source: "Est Républicain",
     summary: "",
     categories: ["culture", "travaux"],
@@ -104,7 +131,7 @@ const ARTICLES = [
   {
     date: "2025-09-01", displayDate: "1 septembre 2025",
     title: "Mandeure. Nouveaux visages à la rentrée du collège Jean-Paul Guyot",
-    url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2hqSGtHMkh6emhlTDZUTk9FNDN6bGNLcjlCbVZRVHRaUjdsS0MtU21RcldhTzIwb0FZWkd0OWd0MDdtMUQ5WmdkeFhZa1dIYkFKRVVKUVU4RWdub1p4b3ItbHE1X015bk5MWEk4VkFHOTFFQ2RMMkF2OTZYVVRPNzRMaGdUY25HN044WlVZcWJ2QTVlN0hDbUx1aFRac3ozUTNieENJaW02ejg?oc=5",
+    url: "https://www.estrepublicain.fr/education/2025/09/01/nouveaux-visages-a-la-rentree-du-college-jean-paul-guyot",
     source: "Est Républicain",
     summary: "",
     categories: ["ecole"],
