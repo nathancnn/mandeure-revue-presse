@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-15";
+const LAST_CHECKED = "2026-12-16";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,78 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-12-15", displayDate: "15 décembre 2026",
+    title: "Mandeure. Travaux, budget et foncier au programme du conseil municipal",
+    url: "https://www.estrepublicain.fr/politique/2026/12/15/travaux-budget-et-foncier-au-programme-du-conseil-municipal",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["travaux", "municipale"],
+    auto: true,
+  },
+  {
+    date: "2026-11-02", displayDate: "2 novembre 2026",
+    title: "Pays de Montbéliard. Un abri de bus dégradé et des feux de conteneurs lors de la soirée d’Halloween à Mandeure",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/11/02/des-abribus-degrades-et-des-feux-de-conteneurs-lors-de-la-soiree-d-halloween-a-mandeure",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["evenement"],
+    auto: true,
+  },
+  {
+    date: "2026-09-09", displayDate: "9 septembre 2026",
+    title: "Mandeure. Une tombola pour Gabriel, 4 ans, très malade et l’espoir dans une nouvelle loi",
+    url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0NJQWtjWHRXUjdOVkNEM2RrSGVNdlJlblYydmhGMl9QaWNERjlPcHZ5emRCSGdzWVFYR3kxQ3pVejRpSmtoYks5QWNGaHRLV3JSNk40MktMWmxTeUZhMldaeGtpVUMxY0tFcTh3YUhBMFhfelBXVVA2WlFzMExwZHhwYnNub2NRQTQ3aUhpaTNCVjZJQkQybFVjS1plUXc3UmhmN3JVTm1zSFV6cmhBRGMtVjlhSTVNUlN4MjlDZGVDdVk?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite", "evenement"],
+    auto: true,
+  },
+  {
+    date: "2026-08-15", displayDate: "15 août 2026",
+    title: "Mandeure. Ils allument un barbecue à même le sol devant un transformateur électrique",
+    url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTNKamd0bmdSU0ZzVUFiYUJFQWNUa3U0OGpzU0E4bFV5U0dFWlgtUWNqNko1WHBFMXBuS0tfSFNXMVFndlotcVBDSGFCN3JkUDQ1eVR1ejlOU2NYVENBVERjQndHUHJ0NDNKb1g0dy00Y1doYl9DeXZEWmdVRzh1LWc2dlEyemdIZXhQNEpmcTRPYlVSZm5PTWU3ME9CUHo2aEVZTG8wTXVzejk5NElUZGtubkN3RXowaVd3Y001aloxX1ZFZlFYXzVhLVcyQ2dFOFE?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-08-15", displayDate: "15 août 2026",
+    title: "Doubs. Habitant de Grenoble, il revient chaque été passer ses vacances dans le camping de son fief à Mandeure",
+    url: "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbngxQnlTWl9ndWdpSDJBS3lZQloxa0Y4aEtCRENXam9YcHA5MVRUd05YN19KdFBJYzdnRWRVQ0FrSWthczdocGVLdUxJRlEwS2FNWU9scjd6S3MzZjBscFZtQWh6N24yR2x6VnJuTzNEQ0g4T2RjV2RObDJoVXRLSDlFSFZBNnVsNGc4VmNxSy1MTEg2dWRkSHRNMzN3Nm5OejZYbjZJQzFjWXNEV2djVlZ2LUlIa0ljTlYtRWpMS3E0V0Y3WTRaOUNYaU5uQ0k4dTdhNEJVWml3OEZBR29WQUpZZFNDQUR3cTlNWkZMUQ?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["camping"],
+    auto: true,
+  },
+  {
+    date: "2026-06-12", displayDate: "12 juin 2026",
+    title: "Belfort. Un premier poste chez Peugeot Motocycles à Mandeure pour Thomas Paraire, diplômé l’an dernier",
+    url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZGhkcXZtX0VYLUYzSkdTSXA0LXNlMlByaU9RVUhlTV9lazczVU5LTGdMQ0tLUlNpa1dXYUp2d3dPOXItTWxHYjZhS2tWb3RhZHpxNzVMT01KckxSVi1GWmM4amJ6T2h2ZjBSWHcyLWFCMTJpUzBpUG5YNGJuVS1xMnJ1Q2VBVDEtNlpjek9NN2hRZFFoSktZajloWnRfdF9tTHpOODljakFwbFB0UkxYR1pSMmV4bXdqQzFpRDAtT2tjWF9Sei1TRV83bVlQZ0g5MTBrR0RQcVVBSnc?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["economie"],
+    auto: true,
+  },
+  {
+    date: "2025-04-04", displayDate: "4 avril 2025",
+    title: "Mandeure. Collégiens et écoliers réunis autour d’un même projet culturel",
+    url: "https://www.estrepublicain.fr/education/2025/04/04/collegiens-et-ecoliers-reunis-autour-d-un-meme-projet-culturel",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2024-10-15", displayDate: "15 octobre 2024",
+    title: "La comédie PapaSSS de passage à Mandeure",
+    url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHZtbDN4WEhEMHpUeU1iaFdpMGtOMG9OdjZmZUtKVE5UMmxjb1FMZXd1Y01PdGVQVXpHMjFHcGU5ckRteG5uNnFDRXBrTDNTTzZwbjVtWHJMNGhrY3Jid3hvUno2Zi1LSFBTdDlIS1YxMFFsbW9DMWZWQVI1NjNUQ19DMWw?oc=5",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
   {
     date: "2026-12-14", displayDate: "14 décembre 2026",
     title: "Mandeure. Plus de 580 aînés mandubiens célébrés à l'approche des fêtes",
@@ -59,7 +131,7 @@ const ARTICLES = [
   {
     date: "2026-08-22", displayDate: "22 août 2026",
     title: "Mandeure. Il allume un barbecue sauvage à même le sol et récolte une amende de 135 €",
-    url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGhfSU4tMjhPSVpIaDBTck1zUUFBYzlCc3ItSE03aTNDalV1dmFPUHR4clc5UGFoSFlDX01weU1UeHRWZGQxaDVkR2lSdi02UDhlZDRzdy1SQ0VHd0haOXNwWWlnTHhzOWZqRDlMYWtOejBTdjRjaUpBWG01Z1hfSnZBTHJwdFVPdHRJdG9sZ0Q0cmNleTloazJ5WWJUTS15ZzFzUDNTbE5WSXRqYXc2QlJlSEhCaVY2RHhLNWhPWFVmSml5d2U3V2lZQVBRMGs?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/08/21/il-allume-un-barbecue-sauvage-a-meme-le-sol-et-recolte-une-amende-de-135",
     source: "Est Républicain",
     summary: "",
     categories: [],
