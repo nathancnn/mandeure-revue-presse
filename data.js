@@ -41,7 +41,7 @@ const ARTICLES = [
   {
     date: "2026-09-09", displayDate: "9 septembre 2026",
     title: "Mandeure. Une tombola pour Gabriel, 4 ans, très malade et l’espoir dans une nouvelle loi",
-    url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0NJQWtjWHRXUjdOVkNEM2RrSGVNdlJlblYydmhGMl9QaWNERjlPcHZ5emRCSGdzWVFYR3kxQ3pVejRpSmtoYks5QWNGaHRLV3JSNk40MktMWmxTeUZhMldaeGtpVUMxY0tFcTh3YUhBMFhfelBXVVA2WlFzMExwZHhwYnNub2NRQTQ3aUhpaTNCVjZJQkQybFVjS1plUXc3UmhmN3JVTm1zSFV6cmhBRGMtVjlhSTVNUlN4MjlDZGVDdVk?oc=5",
+    url: "https://www.estrepublicain.fr/societe/2026/09/09/une-tombola-pour-gabriel-4-ans-tres-malade-et-l-espoir-dans-une-nouvelle-loi",
     source: "Est Républicain",
     summary: "",
     categories: ["securite", "evenement"],
@@ -50,7 +50,7 @@ const ARTICLES = [
   {
     date: "2026-08-15", displayDate: "15 août 2026",
     title: "Mandeure. Ils allument un barbecue à même le sol devant un transformateur électrique",
-    url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTNKamd0bmdSU0ZzVUFiYUJFQWNUa3U0OGpzU0E4bFV5U0dFWlgtUWNqNko1WHBFMXBuS0tfSFNXMVFndlotcVBDSGFCN3JkUDQ1eVR1ejlOU2NYVENBVERjQndHUHJ0NDNKb1g0dy00Y1doYl9DeXZEWmdVRzh1LWc2dlEyemdIZXhQNEpmcTRPYlVSZm5PTWU3ME9CUHo2aEVZTG8wTXVzejk5NElUZGtubkN3RXowaVd3Y001aloxX1ZFZlFYXzVhLVcyQ2dFOFE?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/08/15/ils-allument-un-barbecue-a-meme-le-sol-devant-un-transformateur-electrique",
     source: "Est Républicain",
     summary: "",
     categories: [],
@@ -59,7 +59,7 @@ const ARTICLES = [
   {
     date: "2026-08-15", displayDate: "15 août 2026",
     title: "Doubs. Habitant de Grenoble, il revient chaque été passer ses vacances dans le camping de son fief à Mandeure",
-    url: "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbngxQnlTWl9ndWdpSDJBS3lZQloxa0Y4aEtCRENXam9YcHA5MVRUd05YN19KdFBJYzdnRWRVQ0FrSWthczdocGVLdUxJRlEwS2FNWU9scjd6S3MzZjBscFZtQWh6N24yR2x6VnJuTzNEQ0g4T2RjV2RObDJoVXRLSDlFSFZBNnVsNGc4VmNxSy1MTEg2dWRkSHRNMzN3Nm5OejZYbjZJQzFjWXNEV2djVlZ2LUlIa0ljTlYtRWpMS3E0V0Y3WTRaOUNYaU5uQ0k4dTdhNEJVWml3OEZBR29WQUpZZFNDQUR3cTlNWkZMUQ?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/08/15/habitant-de-grenoble-il-revient-chaque-ete-passer-ses-vacances-dans-le-camping-de-son-fief-a-mandeure",
     source: "Est Républicain",
     summary: "",
     categories: ["camping"],
@@ -68,7 +68,7 @@ const ARTICLES = [
   {
     date: "2026-06-12", displayDate: "12 juin 2026",
     title: "Belfort. Un premier poste chez Peugeot Motocycles à Mandeure pour Thomas Paraire, diplômé l’an dernier",
-    url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZGhkcXZtX0VYLUYzSkdTSXA0LXNlMlByaU9RVUhlTV9lazczVU5LTGdMQ0tLUlNpa1dXYUp2d3dPOXItTWxHYjZhS2tWb3RhZHpxNzVMT01KckxSVi1GWmM4amJ6T2h2ZjBSWHcyLWFCMTJpUzBpUG5YNGJuVS1xMnJ1Q2VBVDEtNlpjek9NN2hRZFFoSktZajloWnRfdF9tTHpOODljakFwbFB0UkxYR1pSMmV4bXdqQzFpRDAtT2tjWF9Sei1TRV83bVlQZ0g5MTBrR0RQcVVBSnc?oc=5",
+    url: "https://www.estrepublicain.fr/education/2026/06/12/un-premier-poste-chez-peugeot-motocycles-a-mandeure-pour-thomas-paraire-diplome-l-an-dernier",
     source: "Est Républicain",
     summary: "",
     categories: ["economie"],
