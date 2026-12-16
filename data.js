@@ -21,6 +21,24 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2024-10-10", displayDate: "10 octobre 2024",
+    title: "Mandeure. Mémoire et souvenir de la Résistance veut assurer sa continuité",
+    url: "https://www.estrepublicain.fr/societe/2024/10/10/memoire-et-souvenir-de-la-resistance-veut-assurer-sa-continuite",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture"],
+    auto: true,
+  },
+  {
+    date: "2024-10-07", displayDate: "7 octobre 2024",
+    title: "Mandeure. 80e  anniversaire de la libération : la commune prépare la célébration",
+    url: "https://www.estrepublicain.fr/societe/2024/10/07/80e-anniversaire-de-la-liberation-la-commune-prepare-la-celebration",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["municipale"],
+    auto: true,
+  },
+  {
     date: "2026-12-15", displayDate: "15 décembre 2026",
     title: "Mandeure. Travaux, budget et foncier au programme du conseil municipal",
     url: "https://www.estrepublicain.fr/politique/2026/12/15/travaux-budget-et-foncier-au-programme-du-conseil-municipal",
