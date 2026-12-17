@@ -22,6 +22,15 @@ const CATEGORIES = [
 const ARTICLES = [
   {
     date: "2026-12-17", displayDate: "17 décembre 2026",
+    title: "Rencontres, conférences à Mandeure : Agenda",
+    url: "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdE53MlNyYUNEakp0TXpOemlBbFB2SlFwZUtFOTBHTVlNbDlIdU9OZkYzMkdfYmlwMzluT1gtSEZVV1lpQjV0TFlUQTBmMDBsWHlXaXVPeWcxZjZYSFFzQXF0dC01bG4xNEFrWTFzQVA1OTkzRFRIRmp1bWZ6aWp0X1p6T3hfLVczMDk0dlBoZkp1OFk0OXFjNEZmc2tkOWwxbDNfdkFUWjNUZHN2TlZ6bXRSZ0FESlZmUENzLUtGX0tSZ3JKbHkyaHE1STZGekxPUGhxZVhVaUhnZmNfWnRiWHdGZ3ZpaWRBX1hGNGF3aw?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture"],
+    auto: true,
+  },
+  {
+    date: "2026-12-17", displayDate: "17 décembre 2026",
     title: "Pays de Montbéliard. « Rien n’est décidé », les inquiétudes sur une possible fusion des écoles maternelles de Mandeure",
     url: "https://www.estrepublicain.fr/education/2026/12/17/rien-n-est-decide-inquietudes-sur-une-possible-fusion-des-ecoles-maternelles",
     source: "Est Républicain",
