@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-16";
+const LAST_CHECKED = "2026-12-17";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,15 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-05-05", displayDate: "5 mai 2026",
+    title: "Résultat élections régionales et départementales 2021 : Mandeure (25350)",
+    url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1Jaak9Jc2hvS0h4aVc2TFZCdmZiZWFhdGZvVTVkcUdCSGxSYi1MYzk2Mm1BQVk2ZVpINVJiVy1NbHJzSUtJMFQzTUNFRmd3amVjcTlFYjd1ZnU3RjVLbzBxSXlpclZMdTVnbUtpWE4teTlFcFFyQmZjb1dCZzl0ZmRXZzhTUk5OcDRwSQ?oc=5",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: ["municipale"],
+    auto: true,
+  },
   {
     date: "2024-10-10", displayDate: "10 octobre 2024",
     title: "Mandeure. Mémoire et souvenir de la Résistance veut assurer sa continuité",
