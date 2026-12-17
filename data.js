@@ -21,6 +21,24 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-17", displayDate: "17 décembre 2026",
+    title: "Pays de Montbéliard. « Rien n’est décidé », les inquiétudes sur une possible fusion des écoles maternelles de Mandeure",
+    url: "https://www.estrepublicain.fr/education/2026/12/17/rien-n-est-decide-inquietudes-sur-une-possible-fusion-des-ecoles-maternelles",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["ecole"],
+    auto: true,
+  },
+  {
+    date: "2026-12-17", displayDate: "17 décembre 2026",
+    title: "« Rien n’est décidé », les inquiétudes sur une possible fusion des écoles maternelles de Mandeure",
+    url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUzl2WWwxNDFJWmFQTm5wZFVjQXlERjR2OHRyc3R6YzNyUl9LX21rQ3VqdzBZcEJCQm9xV0VNNVhtZlJZdW9TWjAtYm1STmxmTG5pQ0xwb1RzNHhyLXptVTF5OUlEb1JOZkZTTmRsYkRscjRPVWx5d3FfNWNwTkRpeWpCLWxkdzdEeVhKMTBvbXVQa21TQ1ZkSXBmZHNNVHR6eFJtZjVRbkNoREladUh3VmZvWGtvdHAydEY2b1RjS3pCT3JQaVE?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["ecole"],
+    auto: true,
+  },
+  {
     date: "2026-05-05", displayDate: "5 mai 2026",
     title: "Résultat élections régionales et départementales 2021 : Mandeure (25350)",
     url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1Jaak9Jc2hvS0h4aVc2TFZCdmZiZWFhdGZvVTVkcUdCSGxSYi1MYzk2Mm1BQVk2ZVpINVJiVy1NbHJzSUtJMFQzTUNFRmd3amVjcTlFYjd1ZnU3RjVLbzBxSXlpclZMdTVnbUtpWE4teTlFcFFyQmZjb1dCZzl0ZmRXZzhTUk5OcDRwSQ?oc=5",
