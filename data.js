@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2024-12-04", displayDate: "4 décembre 2024",
+    title: "Billet. Tags à la police municipale de Mandeure : le poids des mots ou pas…",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2024/12/04/tags-a-la-police-municipale-de-mandeure-le-poids-des-mots-ou-pas",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite", "municipale"],
+    auto: true,
+  },
+  {
     date: "2026-12-17", displayDate: "17 décembre 2026",
     title: "Bons plans et sorties à Mandeure",
     url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUVtUnQzd3BYY1FQU1NoSnBhcUhVbHZDeGNIUUFvMnBEdzdzV1hFakNQOVdBMU91Yk5IODYtWXpXLXQ2cUNCY0xidW5HWTE0NlNLa3A1ZVlUM2NXLUtDM0VjYS1SRlA4U2dNYTBsMlhvMEk3NUhEeHotVk01akQtQzBzekJ6RzhINmNXY1g0VlV5cWYtMU9HaXROcHR4ak15RnlKcm1WVUhPRzdSWmVDbERaVE9KdXZhM1VOM3ZacTl1RlNTYVNvS2h4b19LLWhDNGZtS0otaDVZc0ho?oc=5",
