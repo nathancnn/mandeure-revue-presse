@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-17";
+const LAST_CHECKED = "2026-12-18";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,15 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-12-17", displayDate: "17 décembre 2026",
+    title: "Bons plans et sorties à Mandeure",
+    url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUVtUnQzd3BYY1FQU1NoSnBhcUhVbHZDeGNIUUFvMnBEdzdzV1hFakNQOVdBMU91Yk5IODYtWXpXLXQ2cUNCY0xidW5HWTE0NlNLa3A1ZVlUM2NXLUtDM0VjYS1SRlA4U2dNYTBsMlhvMEk3NUhEeHotVk01akQtQzBzekJ6RzhINmNXY1g0VlV5cWYtMU9HaXROcHR4ak15RnlKcm1WVUhPRzdSWmVDbERaVE9KdXZhM1VOM3ZacTl1RlNTYVNvS2h4b19LLWhDNGZtS0otaDVZc0ho?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
   {
     date: "2026-12-17", displayDate: "17 décembre 2026",
     title: "Rencontres, conférences à Mandeure : Agenda",
@@ -41,7 +50,7 @@ const ARTICLES = [
   {
     date: "2026-12-17", displayDate: "17 décembre 2026",
     title: "« Rien n’est décidé », les inquiétudes sur une possible fusion des écoles maternelles de Mandeure",
-    url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUzl2WWwxNDFJWmFQTm5wZFVjQXlERjR2OHRyc3R6YzNyUl9LX21rQ3VqdzBZcEJCQm9xV0VNNVhtZlJZdW9TWjAtYm1STmxmTG5pQ0xwb1RzNHhyLXptVTF5OUlEb1JOZkZTTmRsYkRscjRPVWx5d3FfNWNwTkRpeWpCLWxkdzdEeVhKMTBvbXVQa21TQ1ZkSXBmZHNNVHR6eFJtZjVRbkNoREladUh3VmZvWGtvdHAydEY2b1RjS3pCT3JQaVE?oc=5",
+    url: "https://www.estrepublicain.fr/education/2026/12/17/rien-n-est-decide-inquietudes-sur-une-possible-fusion-des-ecoles-maternelles",
     source: "Est Républicain",
     summary: "",
     categories: ["ecole"],
