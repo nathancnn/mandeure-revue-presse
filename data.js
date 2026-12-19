@@ -21,6 +21,42 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-08-11", displayDate: "11 août 2026",
+    title: "Pays de Montbéliard. À Mandeure, le seul camping de l’Agglo mise sur les animations pour attirer un public extérieur",
+    url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb2JlalBSTE1GeTN5ek9DWTluR0VldXc2V3dicUZVUnJOR29wRjlST3h3R2E5aFY4T3Nra1phankzQzBfQy1XSm1KbXFJbVFMSmR6UWxmc1dMdWM0ZXE1LVR2V2lHUThmS1l4X0pIOU9qdkVNOW9xYVYtRXJ5VVhLRDVNZWFnNFdycXE1TkFEOE11Ui1YQTJmN1VfX2ZYOXpKZWcwMi1rbHhUclBCcGNReUVuelJxRVB4aGs0Zy1qOHJGWEJVdzlyc3dkczlfR3hyemlZNzZPeUN3VXlLN1JTa05LNjZrUQ?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["camping", "municipale", "evenement"],
+    auto: true,
+  },
+  {
+    date: "2026-07-23", displayDate: "23 juillet 2026",
+    title: "Pays de Montbéliard. À Mandeure, en guerre contre les dépôts sauvages, un élu se débarrasse de ses végétaux",
+    url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMHBVOWp3ZzYtQnJDQ3pwSTNodmNnYmw1dDlmWmNrZ25RY2hRWFpXQ1dsX0FERGN4TlRmaUFET0xyalp5QzNoX25MNjhzNzROejVOeVdHSUhmek5hR0ctQlNTNDJ2QVI4NlZYc01nMTFBdHFUSnRoTXllYmhEY2psVVZWdzloZEhNMUlYdkx5N0ppWkE2dUtITjYtNk5za0ZncUYteV9TN3F5cVEyRzV2aFRNRlhJS2EyWUZDMFc0bjdSd3hBYzZCNU5NLTVuRDdmYVhOLTNjSnFRakhubHc0?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["travaux", "municipale"],
+    auto: true,
+  },
+  {
+    date: "2026-03-15", displayDate: "15 mars 2026",
+    title: "Municipales 2026. À Mandeure, l’heure est à la rupture",
+    url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUkd5VmZLbWZzSnFNd0p4enFXYjBnT2RJcE5iODh2VW4xRmV6eHZ6R20xakE1OVJlaFZsd3M0WC1QWV95cVFscUNobUMtYmNCUmZkcmNiZ2pvSVoyOG1COVpIcERVQWtQSE5BUnY4S1haSDhMTjk1akZzcE9taG1zNHhGQ29GWWF0QWFoeg?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["municipale"],
+    auto: true,
+  },
+  {
+    date: "2026-01-16", displayDate: "16 janvier 2026",
+    title: "Mandeure bientôt sans médecin : la polémique enfle après les vœux à l’Axone",
+    url: "https://www.ici.fr/bourgogne-franche-comte/doubs-25/mandeure/mandeure-bientot-sans-medecin-la-polemique-enfle-apres-les-voeux-a-l-axone-2070833",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: ["evenement"],
+    auto: true,
+  },
+  {
     date: "2024-12-04", displayDate: "4 décembre 2024",
     title: "Billet. Tags à la police municipale de Mandeure : le poids des mots ou pas…",
     url: "https://www.estrepublicain.fr/faits-divers-justice/2024/12/04/tags-a-la-police-municipale-de-mandeure-le-poids-des-mots-ou-pas",
