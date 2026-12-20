@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-20";
+const LAST_CHECKED = "2026-12-21";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -32,7 +32,7 @@ const ARTICLES = [
   {
     date: "2026-08-18", displayDate: "18 août 2026",
     title: "Nord Franche-Comté. L’unique camping du pays de Montbéliard a trouvé son rythme à Mandeure",
-    url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMU85TTlRT2J1UkM3WXZhdldTajRrOXVmYUJDZnFtN1dOZkpZRWk1UmJzMlN3T3J5NWo3UVkxUkt6dHhXcy1xOF84a3FpZ3V0M2xaRTB4ZHVvbU05cUhJUXBfc3hSaGRYSzNxNUlhMW9UUG53bEhFR2JLa1RBOWNlM1pIaUlOd0tBbUdJV2dfV1MtT3dzQ3oyLXdqdmZLUU1qN2M2Y1dBT181cklhcHJxNVZwZGJ1UkRsclI0dVdacFZHVV9SWmc?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/08/09/l-unique-camping-du-pays-de-montbeliard-a-trouve-son-rythme-a-mandeure",
     source: "Est Républicain",
     summary: "",
     categories: ["camping"],
@@ -41,7 +41,7 @@ const ARTICLES = [
   {
     date: "2026-07-19", displayDate: "19 juillet 2026",
     title: "Mandeure | Anniversaire. Noces de diamant pour Viviane et Marcel",
-    url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjNJRjJvR2Q4SkdQdTJYbDJueXJ1THNaRGxqSEMzbFU5SnZqdmVkWXg1X2I3UEZaRlZ3R20xWm1XeE9ScjdQZTVHWHFjZEdCd3I5ZkpiYjYweTRKZE1yTjM5aWNnNlFmclFjZy04d3o2ckJIVWxKMkUxZEg4THYyejJEU09GZlFscF9MamVBb3VETjdhMFA1aDktRjI?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/07/19/noces-de-diamant-pour-viviane-et-marcel",
     source: "Est Républicain",
     summary: "",
     categories: [],
@@ -50,7 +50,7 @@ const ARTICLES = [
   {
     date: "2026-06-25", displayDate: "25 juin 2026",
     title: "Tennis - Tournoi de Mandeure. Auguste Martinez (Seloncourt) sème des promesses sur la terre battue de Mandeure",
-    url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRThOTGFhOXk0Q0hZOTdXNWJSYklWZFFBenkxeUw2eXBGcExKU1dhOHJfYmk0RU9acTllVlg4d1lQTi1YUGpJSDdXM1UzTkpUT1YxYUtfYi0xRDVTLTNyZUtQdWFYbUlfM2dLM0t6YVJuWGNZYVhIaVZybTRrakxnT1U3Ny0zUUxsTkctVnBzSVNFSS1BWkkxRy0zY0llUThiOFJhblVMVndSYmZ2TWZDR3NzMTJZSkxVclRmdGt4VzRmSTlHQ3c?oc=5",
+    url: "https://www.estrepublicain.fr/sport/2026/06/25/auguste-martinez-(seloncourt)-seme-des-promesses-sur-la-terre-battue-de-mandeure",
     source: "Est Républicain",
     summary: "",
     categories: ["sport"],
@@ -59,7 +59,7 @@ const ARTICLES = [
   {
     date: "2026-06-17", displayDate: "17 juin 2026",
     title: "Mandeure. Fête de la musique, ce samedi",
-    url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFFoMVVtZzhHUFo3Tm5HWHdXOXpKbU9oZml1aHhjZy0zVnJ6aG5wUHE0N1d6bGZWWXY3RE5pUy01QkNzc01hMjF3dF9xQUhtR0x0X25jUG5xZHlNS25fVlZxQmRhdkV3TDhDZzluSTlrOEFHcFpzUmhMOFBkVEhmU2s4aEVFa1FCaE5mQ3VB?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/06/17/fete-de-la-musique-ce-samedi",
     source: "Est Républicain",
     summary: "",
     categories: ["culture", "evenement"],
@@ -68,7 +68,7 @@ const ARTICLES = [
   {
     date: "2026-06-14", displayDate: "14 juin 2026",
     title: "Photos. Théâtre antique de Mandeure : l'archéologie livre ses secrets aux plus curieux d'entre nous",
-    url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSWZ0Y0JSUWU3Z3EwNnRqeDBza1U0c0ZFMnc3b2toNFV6NXl6QU9ZVHhDT0VweDBUX1JNUEx5N0hpMnBJOHBPdmhpdFNDRUpjNkVxZ3EtLUVMSXpRWDRQbHVacnRnenJOakxjUDV6RTFkYXRoME5oMm5NVmZnX2Q0U0FSc04yQ2V0bVk1VXg0bkJtTFp1TTlBalkzYXdOM21kNTlrWWJaZnFNUUtfQk95Zy0zc0xtN1o2cDZYM3ozZEM2bFV3a0Zpa0hOY0NSTUw1VEQ1SDRtalhXRTctUzVn?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/06/14/theatre-antique-de-mandeure-l-archeologie-livre-ses-secrets-aux-plus-curieux-d-entre-nous",
     source: "Est Républicain",
     summary: "",
     categories: ["culture"],
@@ -77,7 +77,7 @@ const ARTICLES = [
   {
     date: "2026-05-23", displayDate: "23 mai 2026",
     title: "Mandeure. Feu de haie : une bande d’adolescents suspectée",
-    url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGRkbUZWVGMxVDJCRzZ1RVJlYUlDYUEwLUhPTVJSVDNvQTFZM29TQ1d4dXFNUU85aTNPUm9NSkE3WnBlUW5wZ3dRMHJheDVEYWcxeVZnQkx5blVlR0VPQjRDLWdCSEY4cnZWY293eVZlNUZMT2NjeDRhSWFQOUluRExwS0xXQU9SN2NxeTItcHNjd3ZyWGgyWXFJc013VWFyLTBFUjZlaUxIQUU?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/05/23/feu-de-haie-une-bande-d-adolescents-suspectee",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
@@ -86,7 +86,7 @@ const ARTICLES = [
   {
     date: "2026-05-20", displayDate: "20 mai 2026",
     title: "Mandeure. Fuite de gaz : une vingtaine d’habitants évacués",
-    url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWlHLXhSRHRIMUg5ckU3aHVHTkFfV09DbXI0enkwOGI1UWhFLTVhTjJQVEk0SWRuNTRyMDUxUU1ZNWtMUHV6OWdESnYybVk3UUJsdGt2RXdmU0ZwaTRVOFZrSVhvcFVwM2JoZU5SZUdFaFJON3k5NlFYcFQyaC1lWWpxTVZla1dYWHJQV2RoNUdFU0F5S0dWYUZwUHR2aTMzV211S2ZEVldCRmtH?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/05/20/fuite-de-gaz-une-vingtaine-d-habitants-evacues",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
@@ -95,7 +95,7 @@ const ARTICLES = [
   {
     date: "2026-05-20", displayDate: "20 mai 2026",
     title: "Mandeure. La boulangerie rue de Beaulieu rouvre sous l’enseigne Maison Cassar",
-    url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUpaQlZ2Sk02OTA3c01FWFA3LXRJdThCeUxYemk3cXNGcXdfN05IUjJyOWdfZXpBZWpwR1BLUUJFdUVIZFd0RGJwZnJFOE9kQzZKSTRJUTdkYVVud20zUm4tSjFtOC1Rb3hKU3JXNzlteEZwQmlteGQzQ1ZTX2l2b0RRTlFxV1RjWm9LUHNDdGVzWWhtcXEtQU9tazNqWGVWN1BTZFJXeVhMOE40U1NqLXdZVEJ4elVy?oc=5",
+    url: "https://www.estrepublicain.fr/economie/2026/05/20/la-boulangerie-rue-de-beaulieu-rouvre-sous-l-enseigne-maison-cassar",
     source: "Est Républicain",
     summary: "",
     categories: ["economie"],
@@ -104,7 +104,7 @@ const ARTICLES = [
   {
     date: "2026-03-28", displayDate: "28 mars 2026",
     title: "Mandeure. Stéphane Podgora officiellement installé dans le fauteuil de maire, présente sa nouvelle équipe",
-    url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUpQYTRCYVFDbXczT3JIZkNCOHoyUmhHOGU4U0IxWEduYWdjUjRMd21tMXVJaEtYUTZFNzUyTzJQZ0RlY29aaVRFVjZxQmxnU3BJdGJrVEpfY1NIb1BrQUlDLXFfdjZyNy03ODJJUWFoYVo3TjYyVVgwUmR6d3liYVRLZnVhM2JMOGJHT2lVcjRLOUZrNnVmdzEweXA0LXBUaDdlYTdObW1KTW10Qk5kaWk0bldiakNmU25ORmp4Zzk4aVZtX1FYNTZhQWJiU056N2hpWTRPQkVEdG5YdHc?oc=5",
+    url: "https://www.estrepublicain.fr/politique/2026/03/28/stephane-podgora-officiellement-installe-dans-le-fauteuil-de-maire-presente-sa-nouvelle-equipe",
     source: "Est Républicain",
     summary: "",
     categories: ["municipale"],
@@ -113,7 +113,7 @@ const ARTICLES = [
   {
     date: "2026-03-10", displayDate: "10 mars 2026",
     title: "Municipales 2026. Plus de clarté à Mandeure avec seulement trois listes dans la course",
-    url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2MxLVh5b3ZhNG1najM2anh1a1VmMUJ5QXJJMDlwekluT2xTTUxmemJDNjZ3M0RSV2Zlay0wcnFaYzdsTlFZQi1yNGtwdl9WejJiYUtqX3VidU5IeWdKMDFFLWMxOEVwZEVDdTR1ajBkak95bVVmV3d0aW5XN1lSTklyMEp4RWRhNGhQd29iRkVseDJBZUdlMjJMd05IM0xXWU4tYjRzZnBoZU85MHV4MFFCRk5zZURyTjln?oc=5",
+    url: "https://www.estrepublicain.fr/elections/2026/03/10/plus-de-clarte-a-mandeure-avec-seulement-trois-listes-dans-la-course",
     source: "Est Républicain",
     summary: "",
     categories: ["sport", "municipale"],
@@ -122,7 +122,7 @@ const ARTICLES = [
   {
     date: "2026-01-05", displayDate: "5 janvier 2026",
     title: "Mandeure. Direction Ibiza avec le théâtre de boulevard : « Muchas Gracias », entre rires et quiproquos",
-    url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS0pBaTcybS01UEp6R0RUWlo1VVo0UG13ZDNmb3RRQ0ZVSmFkNFl5NWN0ZW9McER5amd5SU5CQzA1X0IyQTZEZ1NnbENrM1hTRWowQXpQck54bEx4RHhESFpWbjlhay02VUVKeVNLNWJETVBEOGZrSGlQV0RDd1pSOEhOblVSTjVIak5wTVFmSnBnUTZveHBrdnZmZ0lLZ19kSXRMNTYzUjJXZTJIT2pUMTczakZTZ0dnQmRWWVNYYU5QdzlNWGxySWQ2Q2llMlZrVllXMmpKSUpQUFpkTk84?oc=5",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2026/01/05/direction-ibiza-avec-le-theatre-de-boulevard-i-muchas-gracias-i-entre-rires-et-quiproquos",
     source: "Est Républicain",
     summary: "",
     categories: ["culture"],
@@ -131,7 +131,7 @@ const ARTICLES = [
   {
     date: "2025-12-16", displayDate: "16 décembre 2025",
     title: "Mandeure. Fin 2028, des logements et un pôle de santé à la place de l’ancien temple",
-    url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUhkblZ1LUR1NTVBOXN1YXlvV083ZERITHpPNXdnRXpqNWlDZnY4NDhLbkZYc1Nmc2VlSkY5RDd0a185Z3NJU2V2Y19rQWp6bEplMGd0ZWxFMEJ4clRBR3ppVVFtTUU4dEdfRTlzdWhYUVcwVDhDRE9yMHVIRjFRc2NmQ2lsN1R1dWFfZl94Q3Y5UG55SEtZQUJiOFVRbk5hb0ZOd1JaX2pfaGM0dTJHRzhSVnJxY2kwakt3?oc=5",
+    url: "https://www.estrepublicain.fr/sante/2025/12/16/fin-2028-des-logements-et-un-pole-de-sante-a-la-place-de-l-ancien-temple",
     source: "Est Républicain",
     summary: "",
     categories: ["securite", "travaux"],
