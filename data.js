@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2025-08-06", displayDate: "6 août 2025",
+    title: "Doubs. À Mandeure, le petit frère du Colisée et ses vestiges magnétiques",
+    url: "https://www.estrepublicain.fr/culture-loisirs/2025/08/06/a-mandeure-le-petit-frere-du-colisee-et-ses-vestiges-magnetiques",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
     date: "2026-04-18", displayDate: "18 avril 2026",
     title: "Mandeure (25350) : prix des carburants (Essence, Diesel, GPL...)",
     url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd211NmZTZHhUdHBUVWIzWGhaWDdnYWJvdFpaWW8ybEcxRnFfbkN1clRDNlhzeDlrTUEzbHIyNlctTE11MGJKc1haaVBkLVZnY1hKbUhuYUZleTdHSW5iM2FObVE4Znh6V3hEZ3E1bWJIN3ZiSzUyY3FtWnVlUE1La2lDRVcweC1uemJSUGZR?oc=5",
