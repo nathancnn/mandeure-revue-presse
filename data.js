@@ -21,6 +21,24 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2025-03-27", displayDate: "27 mars 2025",
+    title: "Mandeure. Une moisson de prix pour les élèves musiciens",
+    url: "https://www.estrepublicain.fr/societe/2025/03/27/une-moisson-de-prix-pour-les-eleves-musiciens",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture", "ecole"],
+    auto: true,
+  },
+  {
+    date: "2024-11-11", displayDate: "11 novembre 2024",
+    title: "Mandeure. Les victoires des élèves de Mélogamme en finale nationale",
+    url: "https://www.estrepublicain.fr/education/2024/11/11/les-victoires-des-eleves-de-melogamme-en-finale-nationale",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["ecole"],
+    auto: true,
+  },
+  {
     date: "2026-12-20", displayDate: "20 décembre 2026",
     title: "Mandeure. Un jardin enchanté pour partager la magie de Noël",
     url: "https://www.estrepublicain.fr/culture-loisirs/2026/12/20/un-jardin-enchante-pour-partager-la-magie-de-noel",
