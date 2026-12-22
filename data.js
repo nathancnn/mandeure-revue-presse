@@ -32,7 +32,7 @@ const ARTICLES = [
   {
     date: "2026-04-07", displayDate: "7 avril 2026",
     title: "Mandeure : le Chinois Das Solar racheté par le géant de l’électronique TCL",
-    url: "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2NlWHJCWGxEMzhnckI0OUk5ME1QeFFNeS1HZGtEZjByV1hlaTIxTkc4QU1sbFFpeVdGSVBHQ1p6UzBveng1RlV6S0lvcGlYaHlfeDlqOGJ0WUluLXVlbDN4bGYyYmQ4Nkt6TGdGTmxQUU5tMndRcm9oX0lQV1diWXQxVkdjSGFCTUx1TzBLcldhZlp5dEoyMnQxeGxOTWM?oc=5",
+    url: "https://letrois.info/economie-social/mandeure-das-solar-rachete-par-le-geant-de-lelectronique-tcl/",
     source: "Le Trois",
     summary: "",
     categories: ["economie"],
