@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-21";
+const LAST_CHECKED = "2026-12-22";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,24 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2025-10-09", displayDate: "9 octobre 2025",
+    title: "Mandeure. Marche aux lampions pour Octobre Rose, jeudi 16 octobre",
+    url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbExaMEd0Q1hZWFRKbmQzY1c2NVgtc2ltdU92MU8wWkxyblRqSG13V21RR2JuMExPZGM4ZWRCS3RyNWk3c0s5U2k0M3pQY0xlNHZVazlqWldqUjBlVTNGZ1ZXVTY5UDdxSFZiRHNVRmkwZjR4azN3ZG5HMHlrTHNOTThZbDY4QS13UEgtQWQ0NjhSa1l5X2VWYm5wazdaWDd0ajdJ?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
+    date: "2025-04-12", displayDate: "12 avril 2025",
+    title: "Âge, violences, évolution de la société… : Jean-Pierre Hocquet, maire de Mandeure, ne se représentera pas en 2026",
+    url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWNBVTlvRGJUelRmaU4xckl6MDZEX1V5WTR3Q1NnT3ZtcktNcGVreEU2Q1FTX19mTVVWQUNFd1JKQ3psbmoyNEFFSy14am1KaFlWMTlpNXdNLUMzR1hpNnRyNnh5M3BDejQxbjlfM0VjZWZnVzlDSF9PeWt6WlFVV0pndFF6RzhfNHU5LTVSa3lLZnlOQjVFXzBjdjFJREgyTmU2aHdwVmtmWmRzT2pvR0ViWnJGYmJ2S0d1LXlUV3RSeUk5MWtPeUZ0SmZJZFNZQTZFcllDbUd2QWhqUUln?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite", "economie", "municipale"],
+    auto: true,
+  },
   {
     date: "2025-03-27", displayDate: "27 mars 2025",
     title: "Mandeure. Une moisson de prix pour les élèves musiciens",
