@@ -21,9 +21,27 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-22", displayDate: "22 décembre 2026",
+    title: "Mandeure : les paniers solidaires mobilisés pour apporter un peu de Noël aux familles",
+    url: "https://www.toutmontbeliard.com/2026/12/22/mandeure-les-paniers-solidaires-mobilises-pour-apporter-un-peu-de-noel-aux-familles/",
+    source: "ToutMontbéliard.com",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-04-07", displayDate: "7 avril 2026",
+    title: "Mandeure : le Chinois Das Solar racheté par le géant de l’électronique TCL",
+    url: "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2NlWHJCWGxEMzhnckI0OUk5ME1QeFFNeS1HZGtEZjByV1hlaTIxTkc4QU1sbFFpeVdGSVBHQ1p6UzBveng1RlV6S0lvcGlYaHlfeDlqOGJ0WUluLXVlbDN4bGYyYmQ4Nkt6TGdGTmxQUU5tMndRcm9oX0lQV1diWXQxVkdjSGFCTUx1TzBLcldhZlp5dEoyMnQxeGxOTWM?oc=5",
+    source: "Le Trois",
+    summary: "",
+    categories: ["economie"],
+    auto: true,
+  },
+  {
     date: "2025-10-09", displayDate: "9 octobre 2025",
     title: "Mandeure. Marche aux lampions pour Octobre Rose, jeudi 16 octobre",
-    url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbExaMEd0Q1hZWFRKbmQzY1c2NVgtc2ltdU92MU8wWkxyblRqSG13V21RR2JuMExPZGM4ZWRCS3RyNWk3c0s5U2k0M3pQY0xlNHZVazlqWldqUjBlVTNGZ1ZXVTY5UDdxSFZiRHNVRmkwZjR4azN3ZG5HMHlrTHNOTThZbDY4QS13UEgtQWQ0NjhSa1l5X2VWYm5wazdaWDd0ajdJ?oc=5",
+    url: "https://www.estrepublicain.fr/sante/2025/10/09/marche-aux-lampions-pour-octobre-rose-jeudi-16-octobre",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
