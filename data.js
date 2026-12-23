@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-23", displayDate: "23 décembre 2026",
+    title: "Mandeure : 40 coupes remises lors du Palmarès sportif 2026",
+    url: "https://www.toutmontbeliard.com/2026/12/23/mandeure-40-coupes-remises-lors-du-palmares-sportif-2026/",
+    source: "ToutMontbéliard.com",
+    summary: "",
+    categories: ["sport"],
+    auto: true,
+  },
+  {
     date: "2026-12-22", displayDate: "22 décembre 2026",
     title: "Mandeure : les paniers solidaires mobilisés pour apporter un peu de Noël aux familles",
     url: "https://www.toutmontbeliard.com/2026/12/22/mandeure-les-paniers-solidaires-mobilises-pour-apporter-un-peu-de-noel-aux-familles/",
