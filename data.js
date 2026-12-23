@@ -22,6 +22,15 @@ const CATEGORIES = [
 const ARTICLES = [
   {
     date: "2026-12-23", displayDate: "23 décembre 2026",
+    title: "Mandeure. Dernier conseil municipal de l'année",
+    url: "https://www.estrepublicain.fr/politique/2026/12/23/dernier-conseil-municipal-de-l-annee",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["municipale"],
+    auto: true,
+  },
+  {
+    date: "2026-12-23", displayDate: "23 décembre 2026",
     title: "Mandeure : 40 coupes remises lors du Palmarès sportif 2026",
     url: "https://www.toutmontbeliard.com/2026/12/23/mandeure-40-coupes-remises-lors-du-palmares-sportif-2026/",
     source: "ToutMontbéliard.com",
