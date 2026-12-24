@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2025-06-20", displayDate: "20 juin 2025",
+    title: "Mandeure. La papeterie contente « mais prudente » de l’adoption de la loi de simplification",
+    url: "https://www.estrepublicain.fr/economie/2025/06/20/la-papeterie-contente-mais-prudente-de-l-adoption-de-la-loi-de-simplification",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["economie"],
+    auto: true,
+  },
+  {
     date: "2025-03-05", displayDate: "5 mars 2025",
     title: "Doubs. Le club de tennis de Mandeure se plaint d'incivilités réccurentes",
     url: "https://www.estrepublicain.fr/faits-divers-justice/2025/03/05/incivilites-les-joueurs-de-tennis-montent-au-filet",
