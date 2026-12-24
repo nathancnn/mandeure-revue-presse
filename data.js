@@ -21,6 +21,24 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2025-03-05", displayDate: "5 mars 2025",
+    title: "Doubs. Le club de tennis de Mandeure se plaint d'incivilités réccurentes",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2025/03/05/incivilites-les-joueurs-de-tennis-montent-au-filet",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["sport", "association"],
+    auto: true,
+  },
+  {
+    date: "2024-11-30", displayDate: "30 novembre 2024",
+    title: "Mandeure. Il envoie sa colombe turvert, son oiseau préféré, briguer une nouvelle médaille",
+    url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR3Z2NllzWllKMDBieG5Db2M4c3dBeENxa1lubDF2NllfM3YxSE5DbmtJd2I1ZnkteWJqWXI2M0dBOHBGd1gxc3JqSUtNM3VKV2ZxWnBxendVWk1yS2g4V21XaGhKTHJqVXhNSzY2NnBkNVFqRUZSMmZUN19DT3NINFVoNHA3M29HUWNIUTlwdEVVYjRaT29rdGdDaHhRWTk3aXRDMkpuMy0yc1J5cnhpYlZQOExRc2JtbGZ1TGFZQjBady1vcjFjSVdZczZGb3JZRXd0V0Vn?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
     date: "2026-12-23", displayDate: "23 décembre 2026",
     title: "Mandeure. Dernier conseil municipal de l'année",
     url: "https://www.estrepublicain.fr/politique/2026/12/23/dernier-conseil-municipal-de-l-annee",
