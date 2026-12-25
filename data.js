@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-25", displayDate: "25 décembre 2026",
+    title: "Mandeure : un homme de 31 ans placé en garde à vue après avoir menacé des gendarmes",
+    url: "https://www.ici.fr/bourgogne-franche-comte/doubs-25/mandeure/mandeure-un-homme-de-31-ans-place-en-garde-a-vue-apres-avoir-menace-des-gendarmes-4484898",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
     date: "2025-06-20", displayDate: "20 juin 2025",
     title: "Mandeure. La papeterie contente « mais prudente » de l’adoption de la loi de simplification",
     url: "https://www.estrepublicain.fr/economie/2025/06/20/la-papeterie-contente-mais-prudente-de-l-adoption-de-la-loi-de-simplification",
