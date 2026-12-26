@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-24", displayDate: "24 décembre 2026",
+    title: "Randonnées, balades, visites guidées, orientation à Mandeure : Agenda",
+    url: "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTnVUWU9nN2t5ZVV0SkY3ME81Z1J4NWdjdWJEaWYwanBGRzF3cUZqdzRCdWQweGpBejJWdS1LRmRWX1VjUUZXZ3c5Wl9DSTBGV1JpMXZGZWxRV3RkQnJlaWRJMFNqeEZqZ3prMnp6NGRpbUpWTEJxakhKVTI0RXZqYk9Gdkg2aG85VUdTbU5rQ2FJOHBMMTdjUVNMZ1NLXy1SR3owbThOSUlZN0pYYmQxTXB4cmlfVnBOMlMyM1FPMWxibzk1OUhSaXFMRTBGeDZnVE5kZkhMcHpKTEdYbFpMYnk0ZE1Tc3VaVHhXbWpuUkdCMnF6YVNTZHd2U2JVNFdHX2hVQ3ZtdTFKbmZN?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["sport"],
+    auto: true,
+  },
+  {
     date: "2025-06-10", displayDate: "10 juin 2025",
     title: "Pays de Montbéliard. Mandeure : un an de prison pour un « Very bad trip » sur les rives du Doubs",
     url: "https://www.estrepublicain.fr/faits-divers-justice/2025/06/10/un-an-de-prison-pour-un-very-bad-trip-sur-les-rives-du-doubs",
