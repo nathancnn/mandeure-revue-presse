@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-25";
+const LAST_CHECKED = "2026-12-26";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,15 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2025-06-10", displayDate: "10 juin 2025",
+    title: "Pays de Montbéliard. Mandeure : un an de prison pour un « Very bad trip » sur les rives du Doubs",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2025/06/10/un-an-de-prison-pour-un-very-bad-trip-sur-les-rives-du-doubs",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
   {
     date: "2026-12-25", displayDate: "25 décembre 2026",
     title: "Mandeure : un homme de 31 ans placé en garde à vue après avoir menacé des gendarmes",
