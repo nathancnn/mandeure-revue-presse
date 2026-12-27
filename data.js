@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-26";
+const LAST_CHECKED = "2026-12-27";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,15 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2025-05-23", displayDate: "23 mai 2025",
+    title: "Mandeure. Forum de l’emploi le 5 juin",
+    url: "https://www.estrepublicain.fr/politique/2025/05/23/forum-de-l-emploi-le-5-juin",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["economie", "evenement"],
+    auto: true,
+  },
   {
     date: "2026-12-24", displayDate: "24 décembre 2026",
     title: "Randonnées, balades, visites guidées, orientation à Mandeure : Agenda",
