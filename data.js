@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-27", displayDate: "27 décembre 2026",
+    title: "Mandeure. Sept associations récompensées lors du palmarès sportif 2026",
+    url: "https://www.estrepublicain.fr/politique/2026/12/27/sept-associations-recompensees-lors-du-palmares-sportif-2026",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["sport", "association"],
+    auto: true,
+  },
+  {
     date: "2025-05-23", displayDate: "23 mai 2025",
     title: "Mandeure. Forum de l’emploi le 5 juin",
     url: "https://www.estrepublicain.fr/politique/2025/05/23/forum-de-l-emploi-le-5-juin",
