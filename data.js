@@ -21,6 +21,15 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-30", displayDate: "30 décembre 2026",
+    title: "Randonnées, balades, visites guidées, orientation randonnées à Mandeure : Agenda",
+    url: "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSGFMaDJQdzZHMHJFRVJ5aU5UT3htZFpuX2g0SFRjNDlkM0pER2MtMWVCRVV1QUtPejU3UU1JZVRRU3loZFoyMXpFdjFqOXMyT3hHQl9ZaXNEVUZEQ3FmaDNkWEZ0WVBlemJKY1hESkZTejZFMURsYkhsS3Brbi1zbzUwMERWSTF0MWVPSzRIdFd3UmtrVHBYRlg2MEVxc3BiOHVSaVZqOFRTTUgzWllkOTR1OVE4WkxLaklOQWg3cm1OQkQ4a3d5Wjg1empDaXpwakhYcnlraktTWFpxTm5RTVRMMWd3NjhsaE9sZm9QWXIyZlItXzZaSWlYeWJUTFlxc1FuUTRza1dEWldUV1hCVXlpYzQxbVhOemVB?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["sport"],
+    auto: true,
+  },
+  {
     date: "2026-12-27", displayDate: "27 décembre 2026",
     title: "Mandeure. Sept associations récompensées lors du palmarès sportif 2026",
     url: "https://www.estrepublicain.fr/politique/2026/12/27/sept-associations-recompensees-lors-du-palmares-sportif-2026",
