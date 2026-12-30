@@ -4,7 +4,7 @@
    originalement, sans reprise du texte des articles sources.
    LAST_CHECKED est mis a jour a chaque recherche (meme sans nouvel article). */
 
-const LAST_CHECKED = "2026-12-30";
+const LAST_CHECKED = "2026-12-31";
 
 const CATEGORIES = [
   { id: "municipale", label: "Vie municipale & élections", short: "Municipale", color: "#1d4a86" },
@@ -20,6 +20,33 @@ const CATEGORIES = [
 ];
 
 const ARTICLES = [
+  {
+    date: "2026-12-30", displayDate: "30 décembre 2026",
+    title: "Mandeure | Nécrologie. Jacques Schermann s'en est allé",
+    url: "https://www.estrepublicain.fr/societe/2026/12/30/jacques-schermann-s-en-est-alle",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-03-19", displayDate: "19 mars 2026",
+    title: "Mandeure Archives - Page 6 sur 6 - Le Trois -",
+    url: "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOYmlzTFZncWFwSFg4SnZYN0M3Slk2VERBTnhaU280cEVfRmJGR3hvVHJrOG5hdHRIZ2RYNjhpbUNWRDJBLXE3MVVxbUt5cWxGbFo3VQ?oc=5",
+    source: "Le Trois",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2024-09-08", displayDate: "8 septembre 2024",
+    title: "Découvrez le théâtre antique de Mandeure, un bijou gallo-romain unique",
+    url: "https://www.ici.fr/emissions/si-l-histoire-m-etait-comte-avec-fabien-dorier/decouvrez-le-theatre-antique-de-mandeure-un-bijou-gallo-romain-unique-2319097",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: ["culture"],
+    auto: true,
+  },
   {
     date: "2026-12-30", displayDate: "30 décembre 2026",
     title: "Randonnées, balades, visites guidées, orientation randonnées à Mandeure : Agenda",
