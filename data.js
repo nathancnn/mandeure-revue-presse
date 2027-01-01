@@ -21,6 +21,33 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2026-12-31", displayDate: "31 décembre 2026",
+    title: "Tempête Eric : le jardin enchanté de Mandeure se prépare aux premières bourrasques",
+    url: "https://www.ici.fr/emissions/l-info-d-ici-ici-belfort-montbeliard/tempete-eric-le-jardin-enchante-de-mandeure-se-prepare-aux-premieres-bourrasques-6257201",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-12-31", displayDate: "31 décembre 2026",
+    title: "Rencontres, conférences conférences à Mandeure : Agenda",
+    url: "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZVd6OWNxMmhQU0pZQktUOHRJTXpXYzZfQkZJcWNLTEN5Sk9lR24zX3VYdE0wRHNJWFhQOXpuZmNmM0NYMjVMcml4Z1F6SkZMdVpNbGFhbDRIZ0Q1RDBxRFVLWWV2WFpwbUNSR0xqd0lqb0JiTHRkU3k1UWtMRHJHUXFxVTZiZDBVNHpSd1ZaY2h6NXdKYlQ1ZHFhUnAxSDVDdWtfYUg3ZGxiYzlBN2JNYzhDM0E4bEh0djF3TzhfbDdSb21NeFJLemEyTHlmc0ktT2llVHY1THFiM1lWSEw4elVmdmVNLTZZVUIzMHNjUnN6R3BiSURaVzVpckdkRDA?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["culture"],
+    auto: true,
+  },
+  {
+    date: "2024-10-23", displayDate: "23 octobre 2024",
+    title: "Mandeure | Nécrologie. Renée Laurency s’en est allée",
+    url: "https://www.estrepublicain.fr/societe/2024/10/23/renee-laurency-s-en-est-allee",
+    source: "Est Républicain",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
     date: "2026-12-30", displayDate: "30 décembre 2026",
     title: "Mandeure | Nécrologie. Jacques Schermann s'en est allé",
     url: "https://www.estrepublicain.fr/societe/2026/12/30/jacques-schermann-s-en-est-alle",
