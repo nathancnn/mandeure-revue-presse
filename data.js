@@ -32,7 +32,7 @@ const ARTICLES = [
   {
     date: "2026-04-28", displayDate: "28 avril 2026",
     title: "Pays de Montbéliard. Une voiture de L’Est Républicain détruite sur un parking à Mandeure",
-    url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeE5kNUhkR3BBbXhxenFPT2RTUlhNVWlPSTk4c2ExUlVWYnRBU3VYYU5fek1tZkNKYUpscG9uaG16QjhDbjV4SmIxQV9xWkJ6ZnQ3SEVCYlE4U1RILTJxeEhtbklfeGpWZlV6UEM4b1FyS1ZtU3VWbmRoVC02WWNUemt6Q2czay0wYWx6NlhRYURZTk9SM01zU2tmSkpxclJpaVVlX211SjdTSEV5ZFVZRmZSaXJHYkV6dWlIZm9DZW5FSEtyTFE4OWg2SzVXZw?oc=5",
+    url: "https://www.estrepublicain.fr/faits-divers-justice/2026/04/27/une-voiture-de-i-l-est-republicain-i-detruite-sur-un-parking-a-mandeure",
     source: "Est Républicain",
     summary: "",
     categories: ["securite"],
