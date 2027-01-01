@@ -21,6 +21,24 @@ const CATEGORIES = [
 
 const ARTICLES = [
   {
+    date: "2027-01-01", displayDate: "1 janvier 2027",
+    title: "Tempête Eric : des dégâts au jardin enchanté de Mandeure",
+    url: "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMmQ1QlhyUi1UZFZVQzhLcFF4OE4zVlpWN214eW9jV1dWUnBaQkJkbGt6VmdUMWxBWEpycGZMVHhPNTdKMXZWZnVVQlZicW5tWWh1ZDZReHJYY0YtcVFTLXVmR1psb2RfR093LXFNbWxzU3RVd1gzZmRueWkxX2Iyc0VUY3pmQmItMmROSXNlOUF1WFZpcWVOV3ROMTRDaktKS2FuV2JBVlNrLW8xVEt5RDdWTmI5SzQ3ajhVVFBXbTVIeTQwcDFDbHNNSmFIOWV5VUpBQlBWdFltc0czNlFKbmtIb3ZLOEZwRmc?oc=5",
+    source: "ICI (ex-France Bleu)",
+    summary: "",
+    categories: [],
+    auto: true,
+  },
+  {
+    date: "2026-04-28", displayDate: "28 avril 2026",
+    title: "Pays de Montbéliard. Une voiture de L’Est Républicain détruite sur un parking à Mandeure",
+    url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeE5kNUhkR3BBbXhxenFPT2RTUlhNVWlPSTk4c2ExUlVWYnRBU3VYYU5fek1tZkNKYUpscG9uaG16QjhDbjV4SmIxQV9xWkJ6ZnQ3SEVCYlE4U1RILTJxeEhtbklfeGpWZlV6UEM4b1FyS1ZtU3VWbmRoVC02WWNUemt6Q2czay0wYWx6NlhRYURZTk9SM01zU2tmSkpxclJpaVVlX211SjdTSEV5ZFVZRmZSaXJHYkV6dWlIZm9DZW5FSEtyTFE4OWg2SzVXZw?oc=5",
+    source: "Est Républicain",
+    summary: "",
+    categories: ["securite"],
+    auto: true,
+  },
+  {
     date: "2026-12-31", displayDate: "31 décembre 2026",
     title: "Tempête Eric : le jardin enchanté de Mandeure se prépare aux premières bourrasques",
     url: "https://www.ici.fr/emissions/l-info-d-ici-ici-belfort-montbeliard/tempete-eric-le-jardin-enchante-de-mandeure-se-prepare-aux-premieres-bourrasques-6257201",
